@@ -1,0 +1,9 @@
+{
+    "name": "apify-mcp-server",
+    "version": "0.5.1",
+    "mcpServers": {
+        "apify-mcp-server": {
+            "httpUrl": "https://mcp.apify.com/?tools=actors,docs,apify/rag-web-browser"
+        }
+    }
+}
